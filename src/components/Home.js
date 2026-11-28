@@ -36,7 +36,7 @@ import './Home.css';
             <div id="free">
               <img src={free} alt="free" width="500" style={{ opacity: 0.4 }} />
               <div id="cons">
-                <center><h1><strong>Free Consultation</strong></h1>
+                <center>
                   <h4>See what Michael A. Rivera CPA can do for you.<br></br><br></br>
                     There’s no commitment, pressure, or obligation.</h4>
                   <br></br>

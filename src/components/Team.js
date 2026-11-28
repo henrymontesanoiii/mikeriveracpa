@@ -10,20 +10,17 @@ class Team extends React.Component {
       <div>
       <FadeIn>
         <Col >
-          <center><h1><strong>About Me</strong></h1></center>
+          <center><h1><strong>About Michael A. Rivera, CPA</strong></h1></center>
           <br></br>
-          <h5><strong>Michael A. Rivera CPA</strong> is a small accounting firm run by its owner based out of Chatham, NJ. He provides a wide array of accounting, financial, tax and excel services to individuals, small businesses and not for profits.</h5>
+          <h5>Accounting runs in my family. My grandfather, mother and uncle all worked in the industry. I grew up around people who took pride in their work and treated clients like people. I followed their path, graduating from Rowan University in 2009 and becoming a licensed CPA in New York and New Jersey.</h5>
           <br></br>
           <h5>
-            <strong>Michael A. Rivera CPA</strong> is the managing member of Michael A. Rivera CPA. He has more than fifteen years experience in accounting. Michael A. Rivera graduated from Rowan University in 2009 and has since worked in commercial and residential real estate accounting and prepared tax returns part time. In 2018, he decided to shift his focus entirely to providing tax and other accounting services. He has his Master's from Excel University, Inc. and offers consulting services catered to individual and business needs as it relates to Microsoft Excel.</h5>
-          <center><img
-            src={banner}
-            max width="100%"
-                
-                height="auto"
-
-            alt="Logo"
-          /></center>
+          I prepare almost every type of tax return. That includes individual returns, S corporations, partnerships and multi-member LLCs, C corporations, trusts and estates, nonprofit organizations, and so on. Whether you are a family with a straightforward return, a small business owner, or an executor settling an estate, I make sure everything is filed accurately and on time. If you have a tax question before a big decision or something comes up mid-year, you can always call me directly.</h5>
+          <br></br>
+          <h5>I have built my firm around the things clients tell me they value most: responsiveness, easy to understand explanations and deadlines that are actually met.
+          </h5>
+          <br></br>
+          <h5>My office is in New Providence, New Jersey, and I welcome the opportunity to meet you!</h5>
         </Col>
       </FadeIn>
       </div>

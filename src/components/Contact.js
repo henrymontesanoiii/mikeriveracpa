@@ -60,6 +60,7 @@ import './Contact.css';
       
       <br></br>
       <center><h1><strong>Contact Us!</strong></h1></center>
+      <div className="form-container">
       <form ref={form} onSubmit={checkValues}>
       <Modal show={show} onHide={handleClose}>
         <Modal.Header closeButton>
@@ -73,7 +74,6 @@ import './Contact.css';
 
         </Modal.Footer>
       </Modal>
-
       <Form.Group className="mb-3" controlId="formBasicName">
         <Form.Label for="from_name">Name</Form.Label>
         <Form.Control type="name" id = "name" name="from_name" />
@@ -116,6 +116,7 @@ import './Contact.css';
         Submit
       </Button></center>
       </form>
+      </div>
      
     </FadeIn>
  
